@@ -27,4 +27,6 @@ Input = [2, 3, 10, 21, 10, 10, 5, 5, 5, 1, 10]; Output = [10, 5, 1, 2, 3, 21];
 
 **How to:** Implement the interface `ITopIKFrequentElements`.
 
+### 1.2 Load and Stress Exercises ###
+
 
